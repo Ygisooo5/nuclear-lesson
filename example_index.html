@@ -1,74 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Блог о путешествиях | Главная</title>
-<!-- Подключаем внешний файл стилей -->
-<link rel="stylesheet" href="example_style.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Блог о путешествиях | Главная</title>
+    <link rel="stylesheet" href="example_style.css" />
+  </head>
+  <body>
+    <!-- Шапка сайта (Заголовок и навигация) -->
+    <header>
+      <h1>Вокруг Света</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Главная</a></li>
+          <li><a href="#articles">Статьи</a></li>
+          <li>
+            <button class="theme-btn" id="themeBtn">🌙 Темная тема</button>
+          </li>
+        </ul>
+      </nav>
+    </header>
 
-<!-- Шапка сайта (Заголовок и навигация) -->
-<header>
-<h1>Вокруг Света</h1>
-<nav>
-<ul>
-<li><a href="#home">Главная1</a></li>
-<li><a href="#articles">Статьи</a></li>
-<li><a href="#about">Обо мне</a></li>
-</ul>
-</nav>
-</header>
+    <main>
+      <section id="articles">
+        <h2>Публикации</h2>
 
-<!-- Основное содержимое страницы (только одно на странице) -->
-<main>
+        <!-- Поле живого поиска -->
+        <div class="search-container">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Введите название статьи для поиска..."
+          />
+        </div>
 
-<!-- Крупный логический раздел: Список статей -->
-<section id="articles">
-<h2>Новые публикации</h2>
+        <!-- В этот пустой контейнер JavaScript будет вставлять наши статьи -->
+        <div id="postsContainer"></div>
+      </section>
 
-<!-- Независимый, самодостаточный блок: Статья 1 -->
-<article>
-<header>
-<h3>Магия Горного Алтая</h3>
-<p>Опубликовано: <time datetime="2026-09-15">15 сентября 2026</time></p>
-</header>
-<p>В этой статье я расскажу о нашем недельном походе к подножию Белухи. Мы прошли более 50 километров...</p>
-<footer>
-<p>Теги: #алтай #поход #путешествия</p>
-</footer>
-</article>
+      <aside id="about">
+        <h3>Об авторе</h3>
+        <p>
+          Меня зовут Алекс. Я посетил 30 стран и делюсь здесь своим опытом
+          бюджетных поездок.
+        </p>
+        <h3>Подписка</h3>
+        <p>Следите за мной в Telegram и YouTube.</p>
+      </aside>
+    </main>
 
-<!-- Независимый, самодостаточный блок: Статья 2 -->
-<article>
-<header>
-<h3>Выходные в Калининграде</h3>
-<p>Опубликовано: <time datetime="2026-09-10">10 сентября 2026</time></p>
-</header>
-<p>Калининград встретил нас европейской архитектурой и запахом моря. Балтийская коса — обязательное место к посещению...</p>
-<footer>
-<p>Теги: #калининград #балтика #архитектура</p>
-</footer>
-</article>
+    <footer>
+      <p>&copy; 2026 Вокруг Света. Все права защищены.</p>
+      <p><a href="#privacy">Политика конфиденциальности</a></p>
+    </footer>
 
-</section>
-
-<!-- Боковая панель (Дополнительный контент, косвенно связанный с основным) -->
-<aside id="about">
-<h3>Об авторе</h3>
-<p>Меня зовут Алекс. Я посетил 30 стран и делюсь здесь своим опытом бюджетных поездок.</p>
-<h3>Подписка</h3>
-<p>Следите за мной в Telegram и YouTube.</p>
-</aside>
-
-</main>
-
-<!-- Подвал сайта (Юридическая информация, копирайт) -->
-<footer>
-<p>&copy; 2026 Вокруг Света. Все права защищены.</p>
-<p><a href="#privacy">Политика конфиденциальности</a></p>
-</footer>
-
-</body>
+    <script src="example_script.js"></script>
+  </body>
 </html>

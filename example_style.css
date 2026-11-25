@@ -201,3 +201,70 @@ body > footer a:hover {
         padding: 20px;
     }
 }
+
+/* --- СТИЛИ ДЛЯ ТЕМНОЙ ТЕМЫ --- */
+body.dark-theme {
+    background-color: #1a1a2e; /* Темный фон страницы */
+    color: #e2e8f0;            /* Светлый текст */
+}
+
+body.dark-theme header {
+    background-color: #161625; /* Еще более темная шапка */
+}
+
+body.dark-theme article {
+    background-color: #22223b; /* Темные карточки статей */
+    border-color: #4a4e69;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-theme article header h3,
+body.dark-theme section h2,
+body.dark-theme aside h3 {
+    color: #ffffff;            /* Белые заголовки в темной теме */
+}
+
+body.dark-theme aside {
+    background-color: #4a4e69; /* Серый фон сайдбара в темной теме */
+    border-left-color: #1abc9c;
+}
+
+/* Стили для самой кнопки */
+.theme-btn {
+    background-color: #1abc9c;
+    color: white;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: inherit;
+    transition: background 0.3s ease;
+}
+.theme-btn:hover {
+    background-color: #16a085;
+}
+
+/* Свернутый текст статьи */
+.article-text.short {
+    display: -webkit-box;
+    -webkit-line-clamp: 1; /* Ограничиваем текст всего одной строкой */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* --- ПОИСК --- */
+.search-container { margin-bottom: 25px; }
+#searchInput {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    outline: none;
+}
+body.dark-theme #searchInput {
+    background-color: #22223b;
+    color: white;
+    border-color: #4a4e69;
+}

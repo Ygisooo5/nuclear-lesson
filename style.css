@@ -181,7 +181,129 @@ body > footer a:hover {
 }
 
 /* =====================================================
-   5. АДАПТИВНОСТЬ (до 768px)
+   5. КНОПКИ (тема, лайк, читать далее)
+   ===================================================== */
+.theme-btn {
+    background-color: #f1c40f;
+    color: #1b2a49;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: inherit;
+    transition: background 0.3s ease;
+}
+.theme-btn:hover {
+    background-color: #d4ac0d;
+}
+
+.like-btn {
+    margin-top: 10px;
+    padding: 5px 12px;
+    border: 1px solid #e74c3c;
+    border-radius: 4px;
+    background: white;
+    color: #e74c3c;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.read-more-btn {
+    background: none;
+    border: none;
+    color: #2980b9;
+    cursor: pointer;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+    text-decoration: underline;
+}
+
+/* текст свернут до 3 строчек */
+.article-text.short {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* =====================================================
+   6. ПОИСК
+   ===================================================== */
+.search-container { margin-bottom: 25px; }
+#searchInput {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    outline: none;
+}
+#searchInput:focus {
+    border-color: #f1c40f;
+}
+
+.no-results {
+    font-size: 1.1rem;
+    color: #7f8c8d;
+}
+
+/* =====================================================
+   7. ТЕМНАЯ ТЕМА
+   ===================================================== */
+body.dark-theme {
+    background-color: #1a1a2e;
+    color: #e2e8f0;
+}
+
+body.dark-theme header {
+    background-color: #161625;
+}
+
+body.dark-theme article {
+    background-color: #22223b;
+    border-color: #4a4e69;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-theme article header {
+    background-color: transparent;
+}
+
+body.dark-theme article header h3,
+body.dark-theme section h2,
+body.dark-theme aside h3 {
+    color: #ffffff;
+}
+
+body.dark-theme article p {
+    color: #cbd5e0;
+}
+
+body.dark-theme aside {
+    background-color: #4a4e69;
+}
+
+body.dark-theme aside p {
+    color: #e2e8f0;
+}
+
+body.dark-theme #searchInput {
+    background-color: #22223b;
+    color: white;
+    border-color: #4a4e69;
+}
+
+body.dark-theme .like-btn {
+    background-color: #22223b;
+}
+
+body.dark-theme .read-more-btn {
+    color: #74b9ff;
+}
+
+/* =====================================================
+   8. АДАПТИВНОСТЬ (до 768px)
    ===================================================== */
 @media (max-width: 768px) {
     header {
