@@ -17,7 +17,7 @@ themeButton.addEventListener('click', function() {
 // ===============================
 // ПР5. "База данных" тем урока
 // ===============================
-const initialArticles = [
+let initialArticles = JSON.parse(localStorage.getItem('myBlogPosts')) || [
     {
         id: 1,
         title: "Открытие радиоактивности",
@@ -230,4 +230,54 @@ searchInput.addEventListener('input', function(event) {
     });
 
     renderArticles(filteredArticles);
+});
+
+
+// ===============================
+// ПР7. Форма добавления темы
+// ===============================
+const addForm = document.getElementById('addArticleForm');
+const postTitleInput = document.getElementById('postTitle');
+const postTextInput = document.getElementById('postText');
+const postTagsInput = document.getElementById('postTags');
+
+addForm.addEventListener('submit', function(event) {
+    // отменяем перезагрузку страницы
+    event.preventDefault();
+
+    const titleValue = postTitleInput.value.trim();
+    const textValue = postTextInput.value.trim();
+    const tagsValue = postTagsInput.value.trim() || "#ядерная_физика";
+
+    if (titleValue.length < 5) {
+        alert('Ошибка: Заголовок статьи должен быть не короче 5 символов!');
+        return;
+    }
+
+    if (textValue.length < 20) {
+        alert('Ошибка: Описание слишком короткое. Расскажите подробнее (минимум 20 символов)!');
+        return;
+    }
+
+    const today = new Date();
+    const formattedDate = today.toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
+    const isoDate = today.toISOString().split('T')[0];
+
+    const newArticle = {
+        id: initialArticles.length + 1,
+        title: titleValue,
+        date: formattedDate,
+        isoDate: isoDate,
+        image: "",
+        imageCaption: "",
+        text: textValue,
+        tags: tagsValue
+    };
+
+    initialArticles.unshift(newArticle);
+    localStorage.setItem('myBlogPosts', JSON.stringify(initialArticles));
+
+    renderArticles(initialArticles);
+
+    addForm.reset();
 });
