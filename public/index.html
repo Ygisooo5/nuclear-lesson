@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ядерная физика | Урок</title>
+    <!-- Подключаем стили -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Шапка сайта -->
+    <header>
+      <h1>⚛ Атомное ядро</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Главная</a></li>
+          <li><a href="#articles">Урок</a></li>
+          <li><a href="#about">Об уроке</a></li>
+          <li>
+            <button class="theme-btn" id="themeBtn">🌙 Темная тема</button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Раздел с темами урока -->
+      <section id="articles">
+        <h2>Урок: Физика атомного ядра</h2>
+
+        <!-- Форма добавления новой темы -->
+        <form id="addArticleForm" class="article-form">
+          <h3>Добавить новую тему</h3>
+
+          <div class="form-group">
+            <label for="postTitle">Название темы:</label>
+            <input
+              type="text"
+              id="postTitle"
+              required
+              placeholder="Например: Термоядерный синтез на Солнце"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="postText">Текст темы:</label>
+            <textarea
+              id="postText"
+              rows="4"
+              required
+              placeholder="Кратко изложите материал темы..."
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="postTags">Теги (через пробел):</label>
+            <input
+              type="text"
+              id="postTags"
+              placeholder="Например: #синтез #солнце"
+            />
+          </div>
+
+          <button type="submit" class="submit-btn">Добавить тему</button>
+        </form>
+
+        <!-- Поле живого поиска -->
+        <div class="search-container">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Поиск по темам, например: распад, нейтрон, Резерфорд..."
+          />
+        </div>
+
+        <!-- Сюда JavaScript вставляет темы урока -->
+        <div id="postsContainer"></div>
+
+        <!-- старые статические статьи (теперь их делает JS)
+<article>
+<header>
+<h3>Радиоактивность</h3>
+</header>
+<p>...</p>
+</article>
+-->
+      </section>
+
+      <!-- Боковая панель -->
+      <aside id="about">
+        <h3>Об уроке</h3>
+        <p>
+          Конспект урока по разделу «Строение атома и атомного ядра» школьного
+          учебника физики (9 класс, Пёрышкин А.В., Гутник Е.М.).
+        </p>
+        <h3>Главные формулы</h3>
+        <p>N = A − Z</p>
+        <p>E = mc²</p>
+        <p>N = N₀ · 2<sup>−t/T</sup></p>
+        <h3>Как пользоваться</h3>
+        <p>
+          Введите слово в поиск, чтобы найти нужную тему. Нажмите «Читать
+          далее», чтобы раскрыть текст полностью.
+        </p>
+      </aside>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+      <p>&copy; 2026 Студент: Ксения</p>
+      <p><a href="#articles">Наверх к уроку</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
